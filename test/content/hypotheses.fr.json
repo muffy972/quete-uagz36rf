@@ -1,0 +1,146 @@
+{
+  "status": "brouillon_a_valider",
+  "_aide": "Une entrée par élément du décor. certitude : atteste, plausible ou hypothese. Sert à docs/SOURCES_ET_HYPOTHESES.md et à la vue de l'historien (phase 3). Sources à vérifier par l'enseignant.",
+  "elements": [
+    {
+      "id": "relief",
+      "element": "Relief de la colline et des environs",
+      "certitude": "hypothese",
+      "source": "PLACEHOLDER : terrain procédural provisoire. Plus tard : LiDAR Regione Toscana (TODO(donnée)).",
+      "remarque": "Le vrai relief de Monteriggioni n'est pas encore utilisé. La forme générale (colline arrondie qui domine la plaine) est inspirée du site."
+    },
+    {
+      "id": "enceinte",
+      "element": "Tracé de l'enceinte (environ 570 m, environ 180 m de diamètre)",
+      "certitude": "plausible",
+      "source": "Brief du projet, section 4 (à vérifier et à citer : TODO(source)). Construite par Sienne entre 1213 et 1219.",
+      "remarque": "Tracé circulaire simplifié, pas encore calé sur un plan ou une photo aérienne."
+    },
+    {
+      "id": "tours",
+      "element": "14 tours carrées",
+      "certitude": "plausible",
+      "source": "Brief du projet : environ 14 tours, une source en compte 15 (à compter sur un plan : TODO(source)).",
+      "remarque": "Hauteur reconstituée à 17 m : HYPOTHÈSE. Les tours ont été abaissées au XVIe siècle."
+    },
+    {
+      "id": "portes",
+      "element": "Deux portes, au nord et au sud",
+      "certitude": "plausible",
+      "source": "Brief du projet : Porta Fiorentina au nord, Porta Romana au sud (orientations à vérifier : TODO(source)).",
+      "remarque": "Forme des portes et des vantaux imaginée."
+    },
+    {
+      "id": "maisons_paysannes",
+      "element": "Maisons paysannes en torchis et pans de bois, toits de chaume",
+      "certitude": "hypothese",
+      "source": "Reconstitution générique d'un habitat rural médiéval (TODO(source)).",
+      "remarque": "Pas de verre aux fenêtres, seulement des volets en bois. En Toscane, la pierre et la tuile étaient aussi courantes."
+    },
+    {
+      "id": "four_banal",
+      "element": "Four banal",
+      "certitude": "hypothese",
+      "source": "Les fours banals sont attestés dans les seigneuries (TODO(source)). Emplacement imaginé.",
+      "remarque": "Les paysans devaient payer pour y cuire leur pain."
+    },
+    {
+      "id": "puits",
+      "element": "Puits",
+      "certitude": "hypothese",
+      "source": "Emplacement imaginé.",
+      "remarque": ""
+    },
+    {
+      "id": "moulin",
+      "element": "Moulin à eau sur le ruisseau",
+      "certitude": "hypothese",
+      "source": "Les moulins banals sont attestés dans les seigneuries (TODO(source)). Le ruisseau et le moulin sont imaginés.",
+      "remarque": "Aucun ruisseau n'est confirmé à cet endroit : à vérifier avec les données réelles."
+    },
+    {
+      "id": "champ_cereales",
+      "element": "Champs de céréales (chaumes et gerbes en fin d'été)",
+      "certitude": "hypothese",
+      "source": "Emplacements imaginés.",
+      "remarque": ""
+    },
+    {
+      "id": "jardin",
+      "element": "Jardin potager (choux, poireaux, fèves)",
+      "certitude": "hypothese",
+      "source": "Emplacement imaginé. Aucune plante venue d'Amérique.",
+      "remarque": ""
+    },
+    {
+      "id": "vignes",
+      "element": "Vignes sur la pente",
+      "certitude": "plausible",
+      "source": "Culture de la vigne en Toscane au Moyen Âge (TODO(source)). Emplacement imaginé.",
+      "remarque": ""
+    },
+    {
+      "id": "oliviers",
+      "element": "Oliviers sur les pentes",
+      "certitude": "plausible",
+      "source": "Culture de l'olivier en Toscane au Moyen Âge (TODO(source)). Emplacements imaginés.",
+      "remarque": ""
+    },
+    {
+      "id": "cypres",
+      "element": "Cyprès le long de la route",
+      "certitude": "hypothese",
+      "source": "Arbre présent en Toscane depuis l'Antiquité (TODO(source)). Alignement imaginé.",
+      "remarque": ""
+    },
+    {
+      "id": "enclos",
+      "element": "Enclos à bêtes",
+      "certitude": "hypothese",
+      "source": "Emplacement imaginé.",
+      "remarque": ""
+    },
+    {
+      "id": "chateau",
+      "element": "Château : cour d'environ 25 m x 25 m et murs",
+      "certitude": "hypothese",
+      "source": "Reconstitution imaginée pour la séquence. Monteriggioni était une place forte siennoise, pas le château d'un seigneur.",
+      "remarque": "Point critique pour la vue de l'historien : écart entre Monteriggioni et une seigneurie classique."
+    },
+    {
+      "id": "tour_maitresse",
+      "element": "Tour maîtresse (donjon) avec porte surélevée",
+      "certitude": "hypothese",
+      "source": "Forme générique d'une tour seigneuriale (TODO(source)).",
+      "remarque": ""
+    },
+    {
+      "id": "salle_seigneur",
+      "element": "Salle du seigneur (intérieur d'environ 12 m x 7 m)",
+      "certitude": "hypothese",
+      "source": "Aménagement imaginé : table, banc, siège, cheminée, tenture.",
+      "remarque": ""
+    },
+    {
+      "id": "eglise",
+      "element": "Église romane (nef d'environ 20 m x 10 m), abside et clocher",
+      "certitude": "hypothese",
+      "source": "Plan roman générique (TODO(source)). Une église existe à Monteriggioni : forme et date à vérifier.",
+      "remarque": ""
+    },
+    {
+      "id": "grange_dimiere",
+      "element": "Grange dîmière accolée à l'église",
+      "certitude": "hypothese",
+      "source": "Les granges dîmières sont attestées (TODO(source)). Emplacement imaginé.",
+      "remarque": "Elle sert à stocker la dîme."
+    },
+    {
+      "id": "maisons_bourg",
+      "element": "Maisons en pierre dans l'enceinte",
+      "certitude": "hypothese",
+      "source": "Emplacements et formes imaginés.",
+      "remarque": ""
+    }
+  ]
+}
