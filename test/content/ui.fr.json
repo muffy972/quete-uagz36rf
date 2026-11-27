@@ -1,0 +1,71 @@
+{
+  "status": "brouillon_a_valider",
+  "titre": "La Quête Temporelle",
+  "sousTitre": "Vivre dans une seigneurie, au début du XIIIe siècle",
+  "bandeauReconstitution": "Attention : ce village est une reconstitution hypothétique. Le relief et l'enceinte s'inspirent de Monteriggioni, en Toscane. Les maisons, le château, l'église et les personnages sont imaginés à partir de ce que les historiens savent des seigneuries.",
+  "boutonEntrer": "Entrer dans la visite",
+  "chargement": "Chargement du village",
+  "chargementEtapes": {
+    "contenus": "Lecture des contenus",
+    "terrain": "Téléchargement du relief",
+    "monde": "Construction du paysage",
+    "pret": "Prêt"
+  },
+  "aideCommandesClavier": "Se déplacer : Z Q S D ou flèches. Regarder : souris. Courir : Maj. Menu : Échap.",
+  "aideCommandesClic": "Regarder : cliquer-glisser. Se déplacer : cliquer sur le sol, ou Z Q S D. Menu : Échap.",
+  "aideCommandesTactile": "Se déplacer : pouce gauche. Regarder : glisser à droite. Menu : bouton en haut.",
+  "messageLimite": "Retourne vers le village.",
+  "messagePortrait": "Tourne ta tablette en mode paysage pour être plus à l'aise.",
+  "fermer": "Fermer",
+  "menu": {
+    "titre": "Menu",
+    "reprendre": "Reprendre la visite",
+    "commandes": "Commandes à la souris",
+    "commandesPointer": "Souris capturée (regarder en bougeant la souris)",
+    "commandesClic": "Déplacement au clic (sans capture de la souris)",
+    "qualite": "Qualité graphique",
+    "qualiteAuto": "Automatique",
+    "qualiteBas": "Basse",
+    "qualiteMoyen": "Moyenne",
+    "qualiteHaut": "Haute",
+    "ombres": "Ombres",
+    "effacer": "Effacer mes données",
+    "effacerConfirmation": "Effacer toute la progression enregistrée sur cet appareil ?",
+    "effacerFait": "Les données ont été effacées.",
+    "versionSimple": "Passer à la version simplifiée"
+  },
+  "contexteperdu": {
+    "titre": "L'affichage 3D s'est interrompu",
+    "texte": "La tablette a manqué de mémoire graphique. Ta progression est enregistrée.",
+    "bouton": "Recharger"
+  },
+  "lent": {
+    "texte": "La visite semble très lente sur cet appareil.",
+    "bouton": "Voir la version simplifiée",
+    "ignorer": "Continuer quand même"
+  },
+  "repli": {
+    "titre": "La Quête Temporelle : version simplifiée",
+    "intro": "La visite en 3D ne peut pas s'afficher sur cet appareil. Tu peux quand même faire la quête avec cette page.",
+    "missionTitre": "Ta mission",
+    "mission": "Avec ton binôme, tu explores une seigneurie du début du XIIIe siècle. Tu rencontres trois personnages : un paysan, un seigneur et un moine. Tu notes les indices dans ton carnet. À la fin, tu dois expliquer qui dépend de qui, et pourquoi.",
+    "lieuxTitre": "Les trois lieux",
+    "lieux": [
+      "Le village des paysans, sur la pente, avec le four, le moulin et les champs.",
+      "Le château du seigneur, à l'intérieur de l'enceinte, au nord.",
+      "L'église et la grange, sur la place au centre du village fortifié."
+    ],
+    "planTitre": "Plan simplifié de la seigneurie",
+    "planLegende": "Plan schématique, reconstitution hypothétique.",
+    "lienTexte": "Ouvrir la visite de secours (Genially)",
+    "lienAide": "Ce lien ouvre un autre site. Demande l'accord de ton enseignant.",
+    "reessayer": "Réessayer la visite 3D"
+  },
+  "debug": {
+    "titre": "Diagnostic",
+    "copier": "Copier le rapport",
+    "copie": "Rapport copié",
+    "copieManuelle": "Copie impossible : sélectionne le texte ci-dessous et copie-le.",
+    "terrainPlaceholder": "Terrain PLACEHOLDER (provisoire, pas de données réelles)"
+  }
+}

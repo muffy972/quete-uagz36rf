@@ -1,0 +1,20 @@
+{
+  "placeholder": true,
+  "generatorVersion": 3,
+  "label": "PLACEHOLDER : terrain procedural provisoire, pas de donnees reelles",
+  "originX": -750,
+  "originZ": -750,
+  "cols": 751,
+  "rows": 751,
+  "resolution": 2,
+  "zmin": 204.057,
+  "zmax": 271.684,
+  "referenceAltitude": 271.684,
+  "crs": "local (1 unit = 1 m, +X east, -Z north, origin at the village square)",
+  "sources": [
+    "procedural placeholder (tools/make_placeholder_terrain.mjs)"
+  ],
+  "licences": [
+    "generated, no third-party data"
+  ]
+}

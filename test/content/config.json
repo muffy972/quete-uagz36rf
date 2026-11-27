@@ -1,0 +1,9 @@
+{
+  "_aide": "Configuration de la seance. Modifiable sans toucher au code. Voir docs/GUIDE_CONTENUS.md.",
+  "dureeMinutes": 30,
+  "qualite": "auto",
+  "vrActive": false,
+  "variante": "francais",
+  "lienRepli": "https://view.genially.com/6ae64102f2b16fd5495d5bc2",
+  "rayonJouable": 600
+}
