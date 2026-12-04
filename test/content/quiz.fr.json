@@ -1,0 +1,36 @@
+{
+  "status": "brouillon_a_valider",
+  "questions": [
+    {
+      "id": "q_echange",
+      "question": "Que reçoit le paysan en échange de ses redevances et de ses corvées ?",
+      "choix": [
+        "Un salaire en pièces d'argent.",
+        "La protection et la justice du seigneur.",
+        "Le droit d'habiter dans le château.",
+        "Rien du tout."
+      ],
+      "reponse": 1,
+      "explication": "Le seigneur protège les paysans et rend la justice. En échange, les paysans lui doivent des redevances et des corvées."
+    },
+    {
+      "id": "q_banalite",
+      "question": "Qu'est-ce qu'une banalité ?",
+      "choix": [
+        "Une fête organisée au village.",
+        "Une prière dite chaque dimanche.",
+        "L'obligation de payer pour utiliser le four ou le moulin du seigneur.",
+        "Un impôt payé au roi."
+      ],
+      "reponse": 2,
+      "explication": "Le four et le moulin appartiennent au seigneur. Les paysans doivent les utiliser et payer pour cela : ce sont les banalités."
+    },
+    {
+      "id": "q_dime",
+      "question": "Qui perçoit la dîme ?",
+      "choix": ["L'Église.", "Le seigneur.", "Le roi.", "Les chevaliers."],
+      "reponse": 0,
+      "explication": "La dîme, environ un dixième des récoltes, est versée à l'Église. Elle fait vivre les prêtres et aide les pauvres."
+    }
+  ]
+}

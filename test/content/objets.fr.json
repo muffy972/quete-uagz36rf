@@ -1,0 +1,83 @@
+{
+  "status": "brouillon_a_valider",
+  "objets": [
+    {
+      "id": "cruche",
+      "zone": "entrainement",
+      "nom": "Une cruche",
+      "texte": "Une cruche d'eau fraîche. Bravo, tu sais examiner un objet ! Pendant la quête, les objets importants ajoutent une ligne dans ton carnet.",
+      "entrainement": true
+    },
+    {
+      "id": "araire",
+      "zone": "village",
+      "nom": "Un araire",
+      "texte": "Un araire. Le paysan le fait tirer par un bœuf pour retourner la terre. Les jours de corvée, il laboure aussi les champs du seigneur, sans être payé.",
+      "clueId": "clue_objet_araire",
+      "glossary": ["paysan", "corvée", "seigneur"]
+    },
+    {
+      "id": "sac_grain",
+      "zone": "village",
+      "nom": "Un sac de grain au moulin",
+      "texte": "Un sac de blé devant le moulin. Le paysan doit moudre son grain ici, au moulin du seigneur, et laisser une part de la farine en paiement. C'est une banalité.",
+      "clueId": "clue_objet_grain",
+      "glossary": ["paysan", "seigneur", "banalité"]
+    },
+    {
+      "id": "panier_pain",
+      "zone": "village",
+      "nom": "Un panier de pain au four",
+      "texte": "Des pains encore chauds. Les familles cuisent leur pâte au four du seigneur. En échange, elles lui laissent un pain ou une petite somme. C'est aussi une banalité.",
+      "clueId": "clue_objet_pain",
+      "glossary": ["seigneur", "banalité"]
+    },
+    {
+      "id": "ratelier",
+      "zone": "chateau",
+      "nom": "Un râtelier d'armes",
+      "texte": "Des lances, des épées et des boucliers. Le seigneur et ses chevaliers s'entraînent pour défendre le château et les terres alentour.",
+      "clueId": "clue_objet_armes",
+      "glossary": ["seigneur", "château"]
+    },
+    {
+      "id": "coffre",
+      "zone": "chateau",
+      "nom": "Un coffre, des sacs et des volailles",
+      "texte": "Un coffre, des sacs de grain et une cage de poules. Ce sont des redevances, apportées par les paysans à la Saint-Michel, à la fin des récoltes.",
+      "clueId": "clue_objet_coffre",
+      "glossary": ["redevance", "paysan"]
+    },
+    {
+      "id": "parchemin",
+      "zone": "chateau",
+      "nom": "Un parchemin illustré",
+      "texte": "Un parchemin qui rappelle les coutumes de la seigneurie. On y voit le seigneur juger une dispute entre deux paysans. L'amende est notée en bas.",
+      "clueId": "clue_objet_parchemin",
+      "glossary": ["seigneur", "paysan"]
+    },
+    {
+      "id": "gerbes",
+      "zone": "eglise",
+      "nom": "Les gerbes de la dîme",
+      "texte": "Des gerbes de blé devant la grange. Sur chaque dizaine de gerbes récoltées, une est mise de côté pour l'Église. C'est la dîme.",
+      "clueId": "clue_objet_gerbes",
+      "glossary": ["dîme"]
+    },
+    {
+      "id": "enluminure",
+      "zone": "eglise",
+      "nom": "Une enluminure",
+      "texte": "Une image peinte dans un livre : un moine qui prie, un chevalier qui combat, un paysan qui laboure. Ce sont les trois ordres de la société.",
+      "clueId": "clue_objet_enluminure",
+      "glossary": ["paysan", "trois ordres"]
+    },
+    {
+      "id": "livre",
+      "zone": "eglise",
+      "nom": "Un livre de prières",
+      "texte": "Un livre de prières copié à la main. Il faut des mois pour l'écrire. Les moines prient chaque jour pour tous les habitants de la seigneurie.",
+      "clueId": "clue_objet_livre"
+    }
+  ]
+}

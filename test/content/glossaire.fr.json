@@ -1,0 +1,53 @@
+{
+  "status": "brouillon_a_valider",
+  "termes": [
+    {
+      "id": "seigneur",
+      "terme": "seigneur",
+      "formes": ["seigneur", "seigneurs"],
+      "definition": "Personne noble qui possède une terre, la seigneurie, et qui commande aux personnes qui y vivent."
+    },
+    {
+      "id": "paysan",
+      "terme": "paysan",
+      "formes": ["paysan", "paysans", "paysanne", "paysannes"],
+      "definition": "Personne qui cultive la terre. Au Moyen Âge, presque tout le monde est paysan."
+    },
+    {
+      "id": "château",
+      "terme": "château",
+      "formes": ["château", "châteaux"],
+      "definition": "Demeure fortifiée du seigneur. Elle sert à se défendre et à montrer sa puissance."
+    },
+    {
+      "id": "redevance",
+      "terme": "redevance",
+      "formes": ["redevance", "redevances"],
+      "definition": "Ce que le paysan doit verser régulièrement au seigneur : une part des récoltes, des animaux ou de l'argent."
+    },
+    {
+      "id": "corvée",
+      "terme": "corvée",
+      "formes": ["corvée", "corvées"],
+      "definition": "Travail gratuit que le paysan doit faire pour le seigneur, par exemple labourer ses champs."
+    },
+    {
+      "id": "banalité",
+      "terme": "banalité",
+      "formes": ["banalité", "banalités"],
+      "definition": "Obligation d'utiliser, en payant, le four, le moulin ou le pressoir du seigneur."
+    },
+    {
+      "id": "dîme",
+      "terme": "dîme",
+      "formes": ["dîme", "dîmes"],
+      "definition": "Part des récoltes, environ un dixième, que les paysans donnent à l'Église."
+    },
+    {
+      "id": "trois ordres",
+      "terme": "trois ordres",
+      "formes": ["trois ordres"],
+      "definition": "Façon de voir la société au Moyen Âge : ceux qui prient, ceux qui combattent et ceux qui travaillent."
+    }
+  ]
+}

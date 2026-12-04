@@ -1,0 +1,37 @@
+{
+  "status": "brouillon_a_valider",
+  "indices": [
+    { "id": "clue_olivier_travail", "zone": "village" },
+    { "id": "clue_olivier_pain", "zone": "village" },
+    { "id": "clue_olivier_danger", "zone": "village" },
+    { "id": "clue_objet_araire", "zone": "village" },
+    { "id": "clue_objet_grain", "zone": "village" },
+    { "id": "clue_objet_pain", "zone": "village" },
+    { "id": "clue_hugues_protection", "zone": "chateau" },
+    { "id": "clue_hugues_justice", "zone": "chateau" },
+    { "id": "clue_hugues_richesse", "zone": "chateau" },
+    { "id": "clue_objet_armes", "zone": "chateau" },
+    { "id": "clue_objet_coffre", "zone": "chateau" },
+    { "id": "clue_objet_parchemin", "zone": "chateau" },
+    { "id": "clue_anselme_grange", "zone": "eglise" },
+    { "id": "clue_anselme_ordres", "zone": "eglise" },
+    { "id": "clue_anselme_role", "zone": "eglise" },
+    { "id": "clue_objet_gerbes", "zone": "eglise" },
+    { "id": "clue_objet_enluminure", "zone": "eglise" },
+    { "id": "clue_objet_livre", "zone": "eglise" }
+  ],
+  "coupDePouce": {
+    "delaiSecondes": 60,
+    "niveau1": "Ta mission : comprendre qui dépend de qui dans la seigneurie. Interroge le paysan, le seigneur et le moine. Regarde les objets autour d'eux. Note ce que chacun donne et ce que chacun reçoit.",
+    "niveau2": {
+      "village": "Retourne au village des paysans, près du four et du moulin. Un repère est affiché sur la mini-carte.",
+      "chateau": "Retourne au château, dans la salle du seigneur. Un repère est affiché sur la mini-carte.",
+      "eglise": "Retourne sur la place, devant l'église et la grange. Un repère est affiché sur la mini-carte."
+    },
+    "niveau3": {
+      "village": "Que doit faire le paysan pour utiliser le four ou le moulin ? À qui appartiennent-ils ?",
+      "chateau": "Que reçoivent les paysans du seigneur en échange de ce qu'ils lui donnent ?",
+      "eglise": "Que donne le paysan à l'Église, et que fait l'Église pour lui ?"
+    }
+  }
+}

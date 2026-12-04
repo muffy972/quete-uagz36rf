@@ -11,9 +11,9 @@
     "monde": "Construction du paysage",
     "pret": "Prêt"
   },
-  "aideCommandesClavier": "Se déplacer : Z Q S D ou flèches. Regarder : souris. Courir : Maj. Menu : Échap.",
-  "aideCommandesClic": "Regarder : cliquer-glisser. Se déplacer : cliquer sur le sol, ou Z Q S D. Menu : Échap.",
-  "aideCommandesTactile": "Se déplacer : pouce gauche. Regarder : glisser à droite. Menu : bouton en haut.",
+  "aideCommandesClavier": "Se déplacer : Z Q S D ou flèches. Regarder : souris. Courir : Maj. Parler ou examiner : E ou clic. Carnet : J. Menu : Échap.",
+  "aideCommandesClic": "Regarder : cliquer-glisser. Se déplacer : cliquer sur le sol, ou Z Q S D. Parler ou examiner : cliquer dessus ou E. Carnet : J. Menu : Échap.",
+  "aideCommandesTactile": "Se déplacer : pouce gauche. Regarder : glisser à droite. Parler ou examiner : toucher le personnage ou l'objet.",
   "messageLimite": "Retourne vers le village.",
   "messagePortrait": "Tourne ta tablette en mode paysage pour être plus à l'aise.",
   "fermer": "Fermer",
@@ -68,5 +68,161 @@
     "copie": "Rapport copié",
     "copieManuelle": "Copie impossible : sélectionne le texte ci-dessous et copie-le.",
     "terrainPlaceholder": "Terrain PLACEHOLDER (provisoire, pas de données réelles)"
+  },
+  "pseudos": {
+    "titre": "Choisissez vos pseudonymes",
+    "intro": "Vous jouez à deux. Chacun choisit un pseudonyme dans la liste. N'écrivez jamais votre vrai nom.",
+    "joueur1": "Pseudonyme 1",
+    "joueur2": "Pseudonyme 2",
+    "badge": "Couleur de votre badge",
+    "tirage": "Tirer au sort",
+    "valider": "Valider",
+    "erreurIdentiques": "Choisissez deux pseudonymes différents."
+  },
+  "briefing": {
+    "titre": "Votre mission",
+    "texte": [
+      "Nous sommes vers 1230, dans une seigneurie de Toscane.",
+      "Vous allez rencontrer trois personnages : un paysan, un seigneur et un moine. Posez-leur des questions et examinez les objets autour d'eux.",
+      "Chaque découverte s'ajoute dans votre carnet. Notez-y ce que vous apprenez, avec vos mots.",
+      "À la fin, vous devez expliquer qui dépend de qui dans la seigneurie, et pourquoi.",
+      "L'un pilote, l'autre note. Vous changerez de rôle à chaque nouveau lieu."
+    ],
+    "commencer": "Commencer l'entraînement"
+  },
+  "entrainement": {
+    "titre": "Entraînement",
+    "deplacer": "Se déplacer jusqu'aux stèles",
+    "regarder": "Regarder autour de soi",
+    "interagir": "Examiner la cruche posée sur la souche",
+    "fait": "fait",
+    "afaire": "à faire",
+    "termine": "Bravo, vous êtes prêts. La quête commence : suivez le chemin vers le village des paysans, à gauche.",
+    "passer": "Passer l'entraînement"
+  },
+  "hud": {
+    "carnet": "Carnet",
+    "interagirParler": "Parler à {nom}",
+    "interagirExaminer": "Examiner : {nom}",
+    "tempsRestant": "Temps restant : {min} min",
+    "rappelCinq": "Il reste 5 minutes. Pensez à compléter votre carnet."
+  },
+  "roles": {
+    "titre": "Nouveau lieu : changez de rôle !",
+    "texte": "{pilote} pilote. {secretaire} prend le carnet et note."
+  },
+  "dialogue": {
+    "auRevoir": "Au revoir",
+    "dejaPosee": "(déjà posée)",
+    "nouvelIndice": "Nouvel indice noté dans le carnet.",
+    "conseil": "Un conseil :",
+    "ecouter": "Écouter",
+    "questions": "Choisis une question"
+  },
+  "objet": {
+    "fermer": "Fermer",
+    "nouvelIndice": "Nouvel indice noté dans le carnet.",
+    "dejaLu": "Tu as déjà examiné cet objet."
+  },
+  "glossaire": {
+    "titre": "Glossaire",
+    "aide": "Touche un mot souligné pour voir sa définition."
+  },
+  "carnet": {
+    "titre": "Carnet de bord",
+    "fermer": "Fermer le carnet",
+    "pages": ["1. Mission", "2. Indices", "3. Schéma", "4. Ticket de sortie", "Glossaire"],
+    "mission": {
+      "titre": "Mission et règles",
+      "texte": [
+        "Explorez la seigneurie. Interrogez Olivier le paysan, Sire Hugues le seigneur et frère Anselme le moine.",
+        "Examinez les objets marqués d'un losange doré.",
+        "Complétez le tableau d'indices, puis le schéma de la seigneurie."
+      ],
+      "securiteTitre": "Règles de sécurité",
+      "securite": [
+        "N'écrivez aucun nom, aucune adresse, aucune information personnelle.",
+        "Restez polis et respectueux dans vos notes.",
+        "Si quelque chose vous gêne ou vous semble anormal, levez la main et prévenez votre enseignant."
+      ],
+      "binome": "Votre binôme : {p1} et {p2}"
+    },
+    "indices": {
+      "titre": "Tableau d'indices",
+      "vide": "Aucun indice pour l'instant. Parlez aux personnages et examinez les objets.",
+      "colLieu": "Lieu",
+      "colSource": "Personnage ou objet",
+      "colNote": "Ce que j'apprends",
+      "rappel": "140 caractères maximum. Aucun nom, aucune donnée personnelle.",
+      "relire": "Relire",
+      "compteur": "{n} indices trouvés sur {total}"
+    },
+    "schema": {
+      "titre": "Schéma de la seigneurie",
+      "consigne": "Placez les trois groupes dans les cases, puis les obligations sur les flèches. Choisissez une étiquette, puis touchez l'endroit où la poser. Vous pouvez aussi la faire glisser.",
+      "acteurs": "Groupes",
+      "obligations": "Obligations et services",
+      "case": "Case {n}",
+      "caseVide": "case {n} vide",
+      "fleche": "De {a} vers {b}",
+      "poserIci": "Poser ici",
+      "retirer": "Retirer {x}",
+      "selection": "Étiquette choisie : {x}. Touchez une case ou une flèche.",
+      "aucuneCorrection": "Il n'y a pas de correction automatique. Votre enseignant en parlera à la mise en commun.",
+      "rempli": "Votre schéma est complet."
+    },
+    "mission2": {
+      "titre": "Mission supplémentaire : repère une limite de la reconstitution",
+      "consigne": "Choisis un élément du décor signalé comme hypothèse. Écris en une phrase pourquoi c'est une hypothèse.",
+      "choisir": "Élément",
+      "aucun": "Choisir un élément",
+      "phrase": "Ta phrase (140 caractères maximum)"
+    },
+    "ticket": {
+      "titre": "Ticket de sortie",
+      "verrouille": "Le ticket de sortie s'ouvrira à la fin de l'exploration.",
+      "terminerTot": "Terminer l'exploration maintenant",
+      "terminerConfirmation": "Terminer l'exploration ? Vous ne pourrez plus revenir dans la seigneurie.",
+      "bonneReponse": "Bonne réponse.",
+      "mauvaiseReponse": "Ce n'est pas la bonne réponse.",
+      "voirFiche": "Voir la fiche de fin"
+    },
+    "coupDePouce": "Besoin d'un coup de pouce ?",
+    "coupDePouceAttendre": "Patientez encore {s} secondes avant de redemander un coup de pouce.",
+    "coupDePouceNiveau": "Coup de pouce, niveau {n}"
+  },
+  "finExploration": {
+    "titre": "Le temps d'exploration est terminé",
+    "texte": "Fermez la visite et rejoignez la mise en commun avec votre classe. Votre carnet est enregistré sur cet appareil.",
+    "ticket": "Ouvrir le ticket de sortie (quand l'enseignant le demande)"
+  },
+  "fiche": {
+    "titre": "Fiche de fin de séance",
+    "binome": "Binôme",
+    "duree": "Durée d'exploration",
+    "minutes": "{n} min",
+    "indices": "Indices trouvés",
+    "notes": "Notes",
+    "schema": "Schéma",
+    "ticket": "Ticket de sortie",
+    "score": "{n} bonnes réponses sur {total}",
+    "coupsDePouce": "Coups de pouce demandés",
+    "mission2": "Mission supplémentaire",
+    "imprimer": "Imprimer",
+    "copier": "Copier le texte",
+    "copie": "Texte copié.",
+    "copieManuelle": "Copie impossible : sélectionnez le texte ci-dessous et copiez-le.",
+    "historien": "Vue de l'historien",
+    "aucun": "aucun"
+  },
+  "historien": {
+    "titre": "Vue de l'historien",
+    "texte": "Chaque repère montre un élément du décor et son niveau de certitude. Touchez un repère, ou un élément de la liste.",
+    "atteste": "Attesté",
+    "plausible": "Plausible",
+    "hypothese": "Hypothèse",
+    "source": "Source",
+    "remarque": "Remarque",
+    "retour": "Retour à la fiche"
   }
 }

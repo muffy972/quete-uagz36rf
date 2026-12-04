@@ -141,6 +141,55 @@
       "certitude": "hypothese",
       "source": "Emplacements et formes imaginés.",
       "remarque": ""
+    },
+    {
+      "id": "personnages",
+      "element": "Les trois personnages (Olivier, Sire Hugues, frère Anselme)",
+      "certitude": "hypothese",
+      "source": "Personnages inventés pour la séquence (dossier pédagogique). Vêtements simplifiés.",
+      "remarque": "Leurs paroles sont des brouillons à valider par l'enseignant. Ils représentent des groupes, pas des personnes réelles."
+    },
+    {
+      "id": "vie_hameau",
+      "element": "Meules de foin, ruches en paille, tas de bois, moutons",
+      "certitude": "plausible",
+      "source": "Activités rurales courantes au Moyen Âge (TODO(source)). Emplacements imaginés.",
+      "remarque": ""
+    },
+    {
+      "id": "charrettes_tonneaux",
+      "element": "Charrettes et tonneaux",
+      "certitude": "plausible",
+      "source": "Objets courants à l'époque (TODO(source)).",
+      "remarque": ""
+    },
+    {
+      "id": "etal_marche",
+      "element": "Étal de marché sur la place",
+      "certitude": "hypothese",
+      "source": "Un marché sur la place est possible, rien ne le prouve ici.",
+      "remarque": ""
+    },
+    {
+      "id": "croix_chemin",
+      "element": "Croix de chemin au carrefour",
+      "certitude": "hypothese",
+      "source": "Les croix de chemin existent au Moyen Âge (TODO(source)). Emplacement imaginé.",
+      "remarque": ""
+    },
+    {
+      "id": "cour_chateau",
+      "element": "Puits, quintaine (cible d'entraînement) et écurie dans la cour",
+      "certitude": "hypothese",
+      "source": "Aménagements fréquents dans les cours de château (TODO(source)).",
+      "remarque": ""
+    },
+    {
+      "id": "objets_indices",
+      "element": "Objets d'indice (araire, sacs, pain, armes, coffre, parchemin, gerbes, enluminure, livre)",
+      "certitude": "plausible",
+      "source": "Objets de l'époque choisis pour la séquence. Formes simplifiées.",
+      "remarque": "L'enluminure des trois ordres reprend une idée connue des textes du XIe siècle (TODO(source))."
     }
   ]
 }

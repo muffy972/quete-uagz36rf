@@ -1,0 +1,148 @@
+{
+  "status": "brouillon_a_valider",
+  "personnages": [
+    {
+      "id": "olivier",
+      "nameDefault": "Olivier, paysan",
+      "nameToscan": "Oliviero, paysan",
+      "zone": "village",
+      "status": "brouillon_a_valider",
+      "greeting": "Bonjour ! Je suis Olivier. Je cultive la terre, ici, sur la pente. Tu veux savoir comment on vit au village ?",
+      "topics": [
+        {
+          "id": "travail",
+          "question": "Pour qui travailles-tu ?",
+          "answer": "Je cultive mes champs pour nourrir ma famille. Mais plusieurs jours par mois, je travaille sans être payé sur les terres du seigneur. On appelle ça la corvée.",
+          "clueId": "clue_olivier_travail",
+          "glossary": ["corvée", "seigneur"],
+          "hint": "Tu ne m'as pas encore demandé pour qui je travaille."
+        },
+        {
+          "id": "pain",
+          "question": "Où cuis-tu ton pain ?",
+          "answer": "Au four du seigneur, là-bas. Je n'ai pas le droit d'en construire un chez moi. Je dois payer pour l'utiliser, comme le moulin. C'est une banalité.",
+          "clueId": "clue_olivier_pain",
+          "glossary": ["banalité", "seigneur"],
+          "hint": "Demande-moi où je cuis mon pain. Tu apprendras quelque chose."
+        },
+        {
+          "id": "danger",
+          "question": "Que fais-tu quand il y a un danger ?",
+          "answer": "Si des soldats ennemis approchent, nous courons nous abriter derrière les murs. Le seigneur et ses hommes nous défendent. C'est pour ça que nous lui obéissons.",
+          "clueId": "clue_olivier_danger",
+          "glossary": ["seigneur"],
+          "hint": "Demande-moi ce que je fais quand il y a un danger."
+        },
+        {
+          "id": "famille",
+          "question": "Comment vit ta famille ?",
+          "answer": "Nous vivons tous dans une seule pièce, avec le feu au milieu. Nous mangeons surtout du pain, de la bouillie et les légumes du jardin. La viande, c'est pour les fêtes."
+        },
+        {
+          "id": "jeu",
+          "question": "Quel est ton jeu vidéo préféré ?",
+          "offTopic": true
+        }
+      ],
+      "offTopicReply": "Je ne comprends pas ta question. Moi, je peux te parler de mon travail, de mon pain et de ma vie au village.",
+      "allDoneHint": "Je t'ai dit tout ce que je sais. Regarde les objets du village, puis va voir les autres personnages.",
+      "hintAfterAttempts": 3
+    },
+    {
+      "id": "hugues",
+      "nameDefault": "Sire Hugues, seigneur",
+      "nameToscan": "Messer Ugo, seigneur",
+      "zone": "chateau",
+      "status": "brouillon_a_valider",
+      "greeting": "Bienvenue dans ma salle. Je suis Sire Hugues, seigneur de ces terres. Parle, mais sois bref.",
+      "topics": [
+        {
+          "id": "protection",
+          "question": "Que faites-vous pour les habitants ?",
+          "answer": "Je les protège. Mes chevaliers et moi gardons le château et les murs. En cas d'attaque, les paysans viennent s'abriter ici.",
+          "clueId": "clue_hugues_protection",
+          "glossary": ["château", "paysan"],
+          "hint": "Demande-moi ce que je fais pour les habitants."
+        },
+        {
+          "id": "justice",
+          "question": "Qui règle les disputes au village ?",
+          "answer": "C'est moi. Je rends la justice selon les coutumes. Si un paysan vole ou se bat, je le juge et je fixe l'amende.",
+          "clueId": "clue_hugues_justice",
+          "glossary": ["paysan"],
+          "hint": "Tu ne m'as pas demandé qui règle les disputes."
+        },
+        {
+          "id": "richesse",
+          "question": "D'où viennent vos richesses ?",
+          "answer": "De la terre. Les paysans me versent des redevances : une part de leurs récoltes, des poules, des œufs, un peu d'argent. Sans eux, ce château ne tiendrait pas.",
+          "clueId": "clue_hugues_richesse",
+          "glossary": ["redevance", "paysan", "château"],
+          "hint": "Demande-moi d'où viennent mes richesses."
+        },
+        {
+          "id": "journee",
+          "question": "Que faites-vous de vos journées ?",
+          "answer": "Je chasse, je m'entraîne aux armes et je surveille mes terres. Parfois, je rends visite au comte. Lui aussi est mon seigneur, et je lui dois fidélité.",
+          "glossary": ["seigneur"]
+        },
+        {
+          "id": "epee",
+          "question": "Pouvez-vous me prêter votre épée ?",
+          "offTopic": true
+        }
+      ],
+      "offTopicReply": "Je n'ai pas de temps pour cela. Demande-moi plutôt ce que je fais pour mes terres et pour mes gens.",
+      "allDoneHint": "Je n'ai rien à ajouter. Regarde ce qu'il y a dans cette salle, puis va voir les autres.",
+      "hintAfterAttempts": 3
+    },
+    {
+      "id": "anselme",
+      "nameDefault": "Frère Anselme, moine",
+      "nameToscan": "Frate Anselmo, moine",
+      "zone": "eglise",
+      "status": "brouillon_a_valider",
+      "greeting": "Que Dieu te garde. Je suis frère Anselme. Je prie et je m'occupe de cette église. Que veux-tu savoir ?",
+      "topics": [
+        {
+          "id": "grange",
+          "question": "À quoi sert la grange à côté de l'église ?",
+          "answer": "On y range la dîme. Chaque paysan donne à l'Église environ un dixième de sa récolte. Cela nourrit les prêtres et aide les pauvres.",
+          "clueId": "clue_anselme_grange",
+          "glossary": ["dîme", "paysan"],
+          "hint": "Tu ne m'as pas demandé à quoi sert la grange."
+        },
+        {
+          "id": "ordres",
+          "question": "Comment la société est-elle organisée ?",
+          "answer": "Dieu a voulu trois ordres : ceux qui prient, ceux qui combattent et ceux qui travaillent. Chacun a sa place et doit aider les autres.",
+          "clueId": "clue_anselme_ordres",
+          "glossary": ["trois ordres"],
+          "hint": "Demande-moi comment la société est organisée."
+        },
+        {
+          "id": "role",
+          "question": "Que faites-vous pour les habitants ?",
+          "answer": "Je prie pour tous, le seigneur comme les paysans, pour le salut de leur âme. Je baptise les enfants et j'enterre les morts.",
+          "clueId": "clue_anselme_role",
+          "glossary": ["seigneur", "paysan"],
+          "hint": "Demande-moi ce que je fais pour les habitants."
+        },
+        {
+          "id": "comparer",
+          "question": "Les autres personnages pensent-ils comme vous ?",
+          "answer": "Je te dis ce que pense l'Église. Le seigneur et le paysan voient peut-être les choses autrement. Compare nos paroles dans ton carnet.",
+          "glossary": ["seigneur", "paysan"]
+        },
+        {
+          "id": "mer",
+          "question": "Avez-vous déjà vu la mer ?",
+          "offTopic": true
+        }
+      ],
+      "offTopicReply": "Je ne suis jamais allé si loin. Parlons plutôt de l'église et de la vie des fidèles.",
+      "allDoneHint": "Je t'ai tout dit. Regarde les objets près de l'église, et compare avec ce que disent les autres.",
+      "hintAfterAttempts": 3
+    }
+  ]
+}

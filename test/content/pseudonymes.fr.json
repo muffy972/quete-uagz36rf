@@ -1,0 +1,22 @@
+{
+  "status": "brouillon_a_valider",
+  "noms": [
+    "Voyageur",
+    "Pèlerin",
+    "Marcheur",
+    "Veilleur",
+    "Messager",
+    "Conteur",
+    "Batelier",
+    "Éclaireur"
+  ],
+  "couleurs": ["Bleu", "Vert", "Ocre", "Pourpre", "Gris", "Doré"],
+  "badges": [
+    { "id": "bleu", "nom": "Bleu", "hex": "#2f5d9e" },
+    { "id": "rouge", "nom": "Rouge", "hex": "#a33a2c" },
+    { "id": "vert", "nom": "Vert", "hex": "#3d7a3a" },
+    { "id": "jaune", "nom": "Jaune", "hex": "#b88a12" },
+    { "id": "violet", "nom": "Violet", "hex": "#6a3d8f" },
+    { "id": "orange", "nom": "Orange", "hex": "#c25e1b" }
+  ]
+}
