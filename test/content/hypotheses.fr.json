@@ -151,7 +151,7 @@
     },
     {
       "id": "vie_hameau",
-      "element": "Meules de foin, ruches en paille, tas de bois, moutons",
+      "element": "Meules de foin, ruches en paille, tas de bois",
       "certitude": "plausible",
       "source": "Activités rurales courantes au Moyen Âge (TODO(source)). Emplacements imaginés.",
       "remarque": ""
@@ -190,6 +190,20 @@
       "certitude": "plausible",
       "source": "Objets de l'époque choisis pour la séquence. Formes simplifiées.",
       "remarque": "L'enluminure des trois ordres reprend une idée connue des textes du XIe siècle (TODO(source))."
+    },
+    {
+      "id": "porcherie",
+      "element": "Porcherie en pierre sèche avec une petite soue au toit de chaume",
+      "certitude": "hypothese",
+      "source": "L'élevage du porc est très courant dans les campagnes médiévales (TODO(source)). Forme et emplacement imaginés.",
+      "remarque": "Les porcs du Moyen Âge étaient plus petits, plus poilus et plus sombres que les porcs d'aujourd'hui. Ils étaient aussi menés en forêt pour manger des glands."
+    },
+    {
+      "id": "animaux",
+      "element": "Animaux de la ferme : moutons, poules, bœufs, chèvres, chevaux, âne",
+      "certitude": "plausible",
+      "source": "Animaux courants dans une seigneurie médiévale (TODO(source)). Nombre et emplacements imaginés.",
+      "remarque": "Les bœufs tirent l'araire. Les poules et les œufs font partie des redevances payées au seigneur. Les chevaux sont surtout ceux du seigneur."
     }
   ]
 }
