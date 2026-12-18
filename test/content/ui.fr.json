@@ -11,8 +11,8 @@
     "monde": "Construction du paysage",
     "pret": "Prêt"
   },
-  "aideCommandesClavier": "Se déplacer : Z Q S D ou flèches. Regarder : souris. Courir : Maj. Parler ou examiner : E ou clic. Carnet : J. Menu : Échap.",
-  "aideCommandesClic": "Regarder : cliquer-glisser. Se déplacer : cliquer sur le sol, ou Z Q S D. Parler ou examiner : cliquer dessus ou E. Carnet : J. Menu : Échap.",
+  "aideCommandesClavier": "Se déplacer : Z Q S D ou flèches. Regarder : souris. Courir : Maj. Parler ou examiner : E ou clic. Carnet : J. Carte : M. Chemin : G. Menu : Échap.",
+  "aideCommandesClic": "Regarder : cliquer-glisser. Se déplacer : cliquer sur le sol, ou Z Q S D. Parler ou examiner : cliquer dessus ou E. Carnet : J. Carte : M. Chemin : G. Menu : Échap.",
   "aideCommandesTactile": "Se déplacer : pouce gauche. Regarder : glisser à droite. Parler ou examiner : toucher le personnage ou l'objet.",
   "messageLimite": "Retourne vers le village.",
   "messagePortrait": "Tourne ta tablette en mode paysage pour être plus à l'aise.",
@@ -224,5 +224,38 @@
     "source": "Source",
     "remarque": "Remarque",
     "retour": "Retour à la fiche"
+  },
+  "guide": {
+    "titre": "Objectif",
+    "montrer": "Montrer le chemin",
+    "cacher": "Cacher le chemin",
+    "avancer": "Avance de quelques pas.",
+    "regarder": "Regarde autour de toi.",
+    "cruche": "Examine la cruche posée sur la souche.",
+    "parler": "Parle à {nom}, {lieu}.",
+    "examiner": "Examine : {nom}, {lieu}.",
+    "schema": "Ouvre le carnet, page 3, et complète le schéma.",
+    "terminer": "Ouvre le carnet, page 4, pour terminer l'exploration.",
+    "lieux": {
+      "village": "au village",
+      "eglise": "à l'église",
+      "chateau": "au château",
+      "salle": "dans la salle du château"
+    },
+    "cheminAffiche": "Suis les points dorés au sol.",
+    "carte": "Carte",
+    "carteTitre": "Carte de la seigneurie",
+    "carteFermer": "Fermer la carte",
+    "carteOuvrir": "Ouvrir la carte (touche M)",
+    "legendeTitre": "Légende",
+    "visite": "visité",
+    "legende": {
+      "toi": "Toi",
+      "personnage": "Personnage à interroger",
+      "fait": "Personnage déjà interrogé",
+      "objectif": "Objectif",
+      "chemin": "Chemin conseillé",
+      "visite": "Zone déjà visitée (en vert)"
+    }
   }
 }

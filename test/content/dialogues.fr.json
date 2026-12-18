@@ -39,6 +39,12 @@
           "answer": "Nous vivons tous dans une seule pièce, avec le feu au milieu. Nous mangeons surtout du pain, de la bouillie et les légumes du jardin. La viande, c'est pour les fêtes."
         },
         {
+          "id": "payer",
+          "question": "Avec quoi paies-tu ce que tu dois ?",
+          "answer": "Avec ce que je produis : des sacs de grain, des poules, des œufs, du vin. Les pièces d'argent sont rares chez nous. Ce qui reste de la récolte nourrit ma famille jusqu'à l'été suivant.",
+          "glossary": []
+        },
+        {
           "id": "jeu",
           "question": "Quel est ton jeu vidéo préféré ?",
           "offTopic": true
@@ -87,6 +93,12 @@
           "glossary": ["seigneur"]
         },
         {
+          "id": "paysans",
+          "question": "Que pensez-vous des paysans ?",
+          "answer": "Les paysans sont faits pour travailler la terre, comme je suis fait pour combattre. Ils sont rudes et parfois paresseux, il faut les surveiller. Mais sans leur travail, personne ne mangerait.",
+          "glossary": ["paysan"]
+        },
+        {
           "id": "epee",
           "question": "Pouvez-vous me prêter votre épée ?",
           "offTopic": true
@@ -133,6 +145,12 @@
           "question": "Les autres personnages pensent-ils comme vous ?",
           "answer": "Je te dis ce que pense l'Église. Le seigneur et le paysan voient peut-être les choses autrement. Compare nos paroles dans ton carnet.",
           "glossary": ["seigneur", "paysan"]
+        },
+        {
+          "id": "refus",
+          "question": "Que risque un paysan qui refuse de payer la dîme ?",
+          "answer": "Un paysan qui refuse la dîme commet une faute grave. Le prêtre peut l'écarter de l'Église : plus de messe, plus de sacrements. Pour un chrétien de ce temps, c'est une peur terrible.",
+          "glossary": ["dîme", "paysan"]
         },
         {
           "id": "mer",

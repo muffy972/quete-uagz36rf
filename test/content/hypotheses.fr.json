@@ -204,6 +204,62 @@
       "certitude": "plausible",
       "source": "Animaux courants dans une seigneurie médiévale (TODO(source)). Nombre et emplacements imaginés.",
       "remarque": "Les bœufs tirent l'araire. Les poules et les œufs font partie des redevances payées au seigneur. Les chevaux sont surtout ceux du seigneur."
+    },
+    {
+      "id": "maison_tour",
+      "element": "Maisons-tours et ruelles du bourg",
+      "certitude": "plausible",
+      "source": "Les maisons serrées le long de ruelles étroites et les maisons-tours des familles aisées sont typiques des bourgs toscans (TODO(source)). Nombre et emplacements imaginés.",
+      "remarque": "Les maisons ont souvent deux niveaux : l'étable ou la réserve en bas, le logement en haut, avec un escalier extérieur."
+    },
+    {
+      "id": "fontaine",
+      "element": "Fontaine sur la piazza",
+      "certitude": "plausible",
+      "source": "La piazza italienne a presque toujours une fontaine ou un puits (plan du village fourni par l'enseignant, TODO(source)). Forme imaginée.",
+      "remarque": "Sur les hauteurs, l'eau de pluie est aussi gardée dans des citernes."
+    },
+    {
+      "id": "cimetiere",
+      "element": "Cimetière et maison du prêtre à côté de l'église",
+      "certitude": "plausible",
+      "source": "Autour de l'église paroissiale (pieve) on trouve le cimetière et la maison du prêtre (TODO(source)). Emplacements imaginés.",
+      "remarque": ""
+    },
+    {
+      "id": "forge",
+      "element": "Forge du forgeron",
+      "certitude": "plausible",
+      "source": "Le forgeron est un artisan présent dans presque tous les villages (TODO(source)). Emplacement imaginé.",
+      "remarque": ""
+    },
+    {
+      "id": "osteria",
+      "element": "Auberge (osteria) avec sa branche suspendue",
+      "certitude": "hypothese",
+      "source": "Les auberges existent dans les bourgs (TODO(source)). L'enseigne en branche de feuillage est une hypothèse.",
+      "remarque": ""
+    },
+    {
+      "id": "frantoio",
+      "element": "Pressoir à olives (frantoio)",
+      "certitude": "plausible",
+      "source": "Équipement typique de l'Italie, souvent banal dans les zones seigneuriales (TODO(source)). Forme et emplacement imaginés.",
+      "remarque": "L'huile sert à la cuisine et à l'éclairage."
+    },
+    {
+      "id": "lavoir",
+      "element": "Lavoir sur le ruisseau",
+      "certitude": "hypothese",
+      "source": "Emplacement et forme imaginés. Le ruisseau lui-même est une hypothèse.",
+      "remarque": ""
+    },
+    {
+      "id": "edicola",
+      "element": "Petit sanctuaire au bord du chemin (edicola)",
+      "certitude": "plausible",
+      "source": "Les edicole sont courantes au bord des routes italiennes (TODO(source)). Emplacement imaginé.",
+      "remarque": ""
     }
   ]
 }
